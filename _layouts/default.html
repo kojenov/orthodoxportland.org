@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.url != "/" %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    {% if site.header_image %}<img class="banner" src="{{ site.header_image | relative_url }}" alt="">{% endif %}
+    <div class="wrap">
+      <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <p class="tagline">{{ site.tagline }}</p>
+      <nav aria-label="Main">
+        <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
+        <a href="{{ '/churches/' | relative_url }}"{% if page.url == "/churches/" %} aria-current="page"{% endif %}>Churches</a>
+        <a href="{{ '/map/' | relative_url }}"{% if page.url == "/map/" %} aria-current="page"{% endif %}>Map</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="wrap">
+    {% if page.title and page.url != "/" %}<h1>{{ page.title }}</h1>{% endif %}
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Questions or corrections: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
+      &nbsp;|&nbsp; <a href="{{ site.facebook_url }}">Orthodox Portland on Facebook</a></p>
+      <p class="small">Last reviewed {{ site.last_reviewed }}.</p>
+    </div>
+  </footer>
+</body>
+</html>

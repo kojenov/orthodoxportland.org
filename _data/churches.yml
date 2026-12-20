@@ -1,0 +1,166 @@
+# Source of truth for the Churches page. One entry per parish; order = display order.
+- name: "Holy Trinity Greek Orthodox Cathedral"
+  url: "http://www.goholytrinity.org/"
+  jurisdiction: "Greek"
+  jurisdiction_url: "http://www.goarch.org/"
+  city: "Portland, OR"
+  lat: 45.52506567403589
+  lng: -122.63095590104979
+  zoom: 14
+  services:
+    - "8:30 Orthros"
+    - "10:00 Divine Liturgy"
+- name: "St. John the Baptist Ukrainian Orthodox Church"
+  url: "http://www.ukrainian-orthodox.org/"
+  jurisdiction: "Ukrainian"
+  jurisdiction_url: "http://www.uocofusa.org/"
+  city: "Portland, OR"
+  lat: 45.46548129999998
+  lng: -122.648822
+  zoom: 14
+  services:
+    - "10:00 Divine Liturgy"
+- name: "St. Nicholas Orthodox Church"
+  url: "http://stnicholasportland.org/"
+  jurisdiction: "OCA"
+  jurisdiction_url: "http://www.oca.org/"
+  city: "Portland, OR"
+  lat: 45.461257100000005
+  lng: -122.70056690000001
+  zoom: 14
+  services:
+    - "8:30 Matins"
+    - "9:30 Divine Liturgy"
+- name: "St. Stephen Archdeacon and Protomartyr Serbian Orthodox Church"
+  url: "https://www.facebook.com/svetistefanportland"
+  jurisdiction: "Serbian"
+  jurisdiction_url: "http://www.serborth.org/"
+  city: "Portland, OR"
+  lat: 45.44073649384145
+  lng: -122.6353539460327
+  zoom: 15
+  services:
+    - "10:00 Divine Liturgy"
+- name: "Falling Asleep of the Ever-Virgin Mary Orthodox Church"
+  url: "http://www.sfantamaria.org/"
+  jurisdiction: "OCA"
+  jurisdiction_url: "http://www.oca.org/"
+  tradition: "Romanian"
+  facebook: "https://www.facebook.com/sfantamaria.org"
+  city: "Portland, OR"
+  lat: 45.51949610000003
+  lng: -122.52461219999998
+  zoom: 15
+  services:
+    - "9:00 Matins"
+    - "10:00 Divine Liturgy"
+- name: "Church of the Annunciation"
+  url: "http://www.annunciationorthodoxchurch.org/"
+  jurisdiction: "OCA"
+  jurisdiction_url: "http://www.oca.org/"
+  city: "Milwaukie, OR"
+  lat: 45.42494590000005
+  lng: -122.60550871534423
+  zoom: 15
+  services:
+    - "8:00 Matins"
+    - "10:00 Divine Liturgy"
+- name: "Saint George Antiochian Orthodox Church"
+  url: "https://stgeorgepdx.org/"
+  jurisdiction: "Antiochian"
+  jurisdiction_url: "http://www.antiochian.org/"
+  city: "Portland, OR"
+  lat: 45.53821845166858
+  lng: -122.49639408158629
+  zoom: 15
+  services:
+    - "9:00 Matins"
+    - "10:00 Divine Liturgy"
+- name: "St. John the Baptist Greek Orthodox Church"
+  url: "http://www.stjohngoc.org/"
+  jurisdiction: "Greek"
+  jurisdiction_url: "http://www.goarch.org/"
+  city: "Beaverton, OR"
+  lat: 45.512957118131816
+  lng: -122.82564690793458
+  zoom: 13
+  services:
+    - "8:45 Orthros"
+    - "10:00 Divine Liturgy"
+- name: "Holy Apostles Orthodox Church"
+  url: "http://www.holy12.org"
+  jurisdiction: "OCA"
+  jurisdiction_url: "http://www.oca.org/"
+  facebook: "https://www.facebook.com/holyapostles"
+  city: "Vancouver, WA"
+  lat: 45.644900200000016
+  lng: -122.65782730000001
+  zoom: 13
+  services:
+    - "8:00 Matins"
+    - "9:15 Divine Liturgy"
+- name: "St. Matthew the Evangelist Mission"
+  url: "https://www.blagovest.faith"
+  jurisdiction: "OCA"
+  jurisdiction_url: "http://www.oca.org/"
+  city: "Vancouver, WA"
+  lat: 45.621351900000015
+  lng: -122.5275853
+  zoom: 13
+  services:
+    - "9:30 Hours"
+    - "10:00 Divine Liturgy"
+- name: "Descent of the Holy Spirit"
+  url: "http://oca.org/parishes/oca-ro-oredsh"
+  jurisdiction: "OCA"
+  jurisdiction_url: "http://www.oca.org/"
+  tradition: "Romanian"
+  city: "Oregon City, OR"
+  lat: 45.30757490000001
+  lng: -122.57012170000002
+  zoom: 13
+  services:
+    - "10:30 Divine Liturgy"
+- name: "Holy New Martyrs and Confessors of Russia Orthodox Church"
+  url: "http://russianchurchoregon.org/"
+  jurisdiction: "ROCOR"
+  jurisdiction_url: "http://www.synod.com/"
+  city: "Mulino, OR"
+  lat: 45.243615000000005
+  lng: -122.58338300000003
+  zoom: 13
+  services:
+    - "9:30 Divine Liturgy"
+- name: "Orthodox Christian Church of Salem"
+  url: "http://salemorthodoxchurch.org/"
+  jurisdiction: "Greek"
+  jurisdiction_url: "http://www.goarch.org/"
+  city: "Salem, OR"
+  lat: 44.95062831948888
+  lng: -122.97684887724608
+  zoom: 12
+  services:
+    - "9:00 Orthros"
+    - "10:00 Divine Liturgy"
+- name: "St. Brendan the Navigator Eastern Orthodox Mission"
+  url: "https://orthodoxastoria.org/"
+  jurisdiction: "OCA"
+  jurisdiction_url: "http://www.oca.org/"
+  city: "Astoria, OR"
+  lat: 46.1803949312422
+  lng: -123.85194539999998
+  zoom: 11
+  services:
+    - "8:30 Matins"
+    - "10:00 Divine Liturgy"
+- name: "St. John the Forerunner Greek Orthodox Monastery"
+  url: "http://www.stjohnmonastery.org/"
+  jurisdiction: "Greek"
+  jurisdiction_url: "http://www.goarch.org/"
+  city: "Goldendale, WA"
+  lat: 45.93560576626753
+  lng: -120.67970593652342
+  zoom: 10
+  services:
+    - "6:30 Orthros"
+    - "9:00 Divine Liturgy"
