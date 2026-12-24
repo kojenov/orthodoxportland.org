@@ -2,8 +2,8 @@ title: Orthodox Portland
 tagline: Information for Orthodox Christians in the Portland area
 description: Directory of Orthodox churches in the Portland, Oregon area, with a map.
 # Set to your final address when you switch DNS, e.g. https://www.orthodoxportland.org
-url: ""
-baseurl: "/orthodoxportland.org"
+url: "https://orthodoxportland.org"
+baseurl: ""
 
 contact_email: editor@orthodoxportland.org
 facebook_url: https://www.facebook.com/orthodoxportland
